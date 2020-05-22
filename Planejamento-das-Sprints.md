@@ -3,39 +3,65 @@
 ## SPRINT 0
 
 **Número da Sprint:** 0
+
 **Data de Início:** 04/05/2020
+
 **Data de Término:** 17/05/2020
+
 **Duração:** Duas Semanas
-**Pontos Planejados: **6
+
+**Pontos Planejados:** 6
+
 **Pontos Adicionados:** 0
-**Pontos Totais: **6
+
+**Pontos Totais:** 6
+
 
 ## SPRINT 1
 
 **Número da Sprint:** 0
-**Data de Início:** 04/05/2020
-**Data de Término:** 17/05/2020
+
+**Data de Início:** 18/05/2020
+
+**Data de Término:** 31/05/2020
+
 **Duração:** Duas Semanas
+
 **Pontos Planejados: **6
+
 **Pontos Adicionados:** 0
-**Pontos Totais: **0
+
+**Pontos Totais:** 0
 
 ## SPRINT 2
 
 **Número da Sprint:** 0
+
 **Data de Início:** 04/05/2020
+
 **Data de Término:** 17/05/2020
+
 **Duração:** Duas Semanas
+
 **Pontos Planejados: **4
+
 **Pontos Adicionados:** 0
+
 **Pontos Totais: **0
+
 
 ## SPRINT 3
 
 **Número da Sprint:** 0
+
 **Data de Início:** 04/05/2020
+
 **Data de Término:** 17/05/2020
+
 **Duração:** Duas Semanas
-**Pontos Planejados: **8
+
+**Pontos Planejados:** 8
+
 **Pontos Adicionados:** 0
-**Pontos Totais: **0
+
+**Pontos Totais:** 0
