@@ -1,6 +1,6 @@
-# Planejamento do Cronograma das Sprints
+## Planejamento do Cronograma das Sprints
 
-## SPRINT 0
+### SPRINT 0
 
 **Número da Sprint:** 0
 
@@ -17,7 +17,7 @@
 **Pontos Totais:** 6
 
 
-## SPRINT 1
+### SPRINT 1
 
 **Número da Sprint:** 0
 
@@ -33,7 +33,7 @@
 
 **Pontos Totais:** 0
 
-## SPRINT 2
+### SPRINT 2
 
 **Número da Sprint:** 0
 
@@ -50,7 +50,7 @@
 **Pontos Totais: **0
 
 
-## SPRINT 3
+### SPRINT 3
 
 **Número da Sprint:** 0
 
