@@ -37,9 +37,9 @@
 
 **Número da Sprint:** 0
 
-**Data de Início:** 04/05/2020
+**Data de Início:** 01/06/2020
 
-**Data de Término:** 17/05/2020
+**Data de Término:** 14/06/2020
 
 **Duração:** Duas Semanas
 
@@ -54,9 +54,9 @@
 
 **Número da Sprint:** 0
 
-**Data de Início:** 04/05/2020
+**Data de Início:** 15/06/2020
 
-**Data de Término:** 17/05/2020
+**Data de Término:** 29/06/2020
 
 **Duração:** Duas Semanas
 
