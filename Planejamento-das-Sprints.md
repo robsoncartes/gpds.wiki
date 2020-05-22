@@ -43,7 +43,7 @@
 
 **Duração:** Duas Semanas
 
-**Pontos Planejados: **4
+**Pontos Planejados:** 4
 
 **Pontos Adicionados:** 0
 
