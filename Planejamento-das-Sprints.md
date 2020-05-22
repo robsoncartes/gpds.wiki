@@ -1,4 +1,4 @@
-# Planejamento do cronograma das Sprints
+# Planejamento do Cronograma das Sprints
 
 ## SPRINT 0
 
