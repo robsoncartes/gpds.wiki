@@ -1,10 +1,10 @@
-Número da Sprint: 0 
+**Número da Sprint:** 0 
 
-Data de Início: 04/05/2020 
+**Data de Início:** 18/05/2020 
 
-Data de Término: 17/05/2020 
+**Data de Término:** 31/05/2020 
 
-Duração: Duas Semanas 
+**Duração:** Duas Semanas 
 
 **Pontos Planejados:** 6 
 
