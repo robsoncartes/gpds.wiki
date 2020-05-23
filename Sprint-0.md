@@ -13,5 +13,3 @@
 **Pontos Adicionados:** 0
 
 **Pontos Totais:** 6
-
-## Levantamento de Requisitos
