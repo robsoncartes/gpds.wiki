@@ -1,1 +1,1 @@
-Bem-vindo a página inicial de Gestão de Desenvolvimento de Processos
+Bem-vindo a página inicial de Gestão de Processos de Desenvolvimento de Software
