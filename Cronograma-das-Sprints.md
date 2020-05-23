@@ -10,11 +10,11 @@
 
 **Duração:** Duas Semanas
 
-**Pontos Planejados:** 6
+**Pontos Planejados:** 10
 
-**Pontos Adicionados:** 0
+**Pontos Adicionados:** 5
 
-**Pontos Totais:** 6
+**Pontos Totais:** 5
 
 
 ### SPRINT 1
