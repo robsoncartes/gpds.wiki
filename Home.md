@@ -1,3 +1,7 @@
+### **Curso:** Tecnologia em Banco de Dados
+## **Disciplina:** Gestão de Processos de Desenvolvimento de Software
+## **Professor:** Emanuel Mineda Carneiro
+
 ### **Equipe Scrum**
 |      Membro     	|             Email             	|               Github              	|
 |:---------------:	|:-----------------------------:	|:---------------------------------:	|
