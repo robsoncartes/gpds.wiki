@@ -8,8 +8,8 @@
 
 **Duração:** Duas Semanas
 
-**Pontos Planejados:** 5
+**Pontos Planejados:** 10
 
 **Pontos Adicionados:** 0
 
-**Pontos Totais:** 4
+**Pontos Totais:** 5
