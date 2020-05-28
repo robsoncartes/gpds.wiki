@@ -1,6 +1,6 @@
 ### SPRINT 3
 
-**Número da Sprint:** 0
+**Número da Sprint:** 3
 
 **Data de Início:** 15/06/2020
 
