@@ -1,6 +1,6 @@
 ### SPRINT 2
 
-**Número da Sprint:** 0
+**Número da Sprint:** 2
 
 **Data de Início:** 01/06/2020
 
