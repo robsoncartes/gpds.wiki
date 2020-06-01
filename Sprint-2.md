@@ -6,5 +6,5 @@
 **Duração:** Duas Semanas\
 **Pontos Planejados:** 4\
 **Pontos Adicionados:** 0\
-**Pontos Totais: **0\
+**Pontos Totais:** 0\
 **Data de Apresentação:** 15/06/2020
