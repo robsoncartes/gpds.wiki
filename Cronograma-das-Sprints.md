@@ -9,7 +9,7 @@
 **Pontos Planejados:** 10\
 **Pontos Adicionados:** 5\
 **Pontos Totais:** 5\
-**Apresentação:** 18/05/2020\
+**Apresentação:** 18/05/2020
 
 ### SPRINT 1
 
