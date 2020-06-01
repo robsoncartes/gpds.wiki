@@ -9,7 +9,7 @@
 **Pontos Planejados:** 10\
 **Pontos Adicionados:** 5\
 **Pontos Totais:** 5\
-**Apresentação:** 18/05/2020
+**Data de Apresentação:** 18/05/2020
 
 ### SPRINT 1
 
@@ -20,7 +20,7 @@
 **Pontos Planejados:** 6\
 **Pontos Adicionados:** 0\
 **Pontos Totais:** 0\
-**Apresentação:** 01/06/2020\
+**Data de Apresentação:** 01/06/2020
 
 ### SPRINT 2
 
@@ -31,13 +31,15 @@
 **Pontos Planejados:** 4\
 **Pontos Adicionados:** 0\
 **Pontos Totais: **0\
+**Data de Apresentação:** 15/06/2020
 
 ### SPRINT 3
 
 **Número da Sprint:** 0\
 **Data de Início:** 15/06/2020\
-**Data de Término:** 29/06/2020\
+**Data de Término:** 28/06/2020\
 **Duração:** Duas Semanas\
 **Pontos Planejados:** 8\
 **Pontos Adicionados:** 0\
 **Pontos Totais:** 0\
+**Data de Apresentação:** 29/06/2020
