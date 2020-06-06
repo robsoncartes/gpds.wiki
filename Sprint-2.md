@@ -1,7 +1,7 @@
 
-### SPRINT 1
+### SPRINT 2
 
-**Número da Sprint:** 0\
+**Número da Sprint:** 2\
 **Data de Início:** 18/05/2020\
 **Data de Término:** 31/05/2020\
 **Duração:** Duas Semanas\
