@@ -1,6 +1,6 @@
-### SPRINT 3
+### SPRINT 4
 
-**Número da Sprint:** 0\
+**Número da Sprint:** 4\
 **Data de Início:** 15/06/2020\
 **Data de Término:** 28/06/2020\
 **Duração:** Duas Semanas\
